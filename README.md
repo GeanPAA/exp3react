@@ -20,7 +20,7 @@ Este proyecto incluye rutas, consumo de API, componentes reutilizables y diseño
 
 ## 🚀 Demo
  
-🎥 Video: https://youtube.com/@mtgeangg?si=SQlNRsU75oJzT4qb
+🎥 Video: https://youtu.be/J0p0DmLvPM4
 
 ---
 
