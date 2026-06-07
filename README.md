@@ -12,6 +12,12 @@ Este proyecto incluye rutas, consumo de API, componentes reutilizables y diseño
 
 ---
 
+## 🚀 Deploy
+
+🔗 Link de Vercel: https://exp3react.vercel.app
+
+---
+
 ## 🚀 Demo
  
 🎥 Video: https://youtube.com/@mtgeangg?si=SQlNRsU75oJzT4qb
