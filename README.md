@@ -1,16 +1,88 @@
-# React + Vite
+# 🛸 Rick & Morty Universe - React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con React que consume la API pública de Rick & Morty para mostrar información de personajes del universo.
 
-Currently, two official plugins are available:
+Este proyecto incluye rutas, consumo de API, componentes reutilizables y diseño con Shadcn UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 👨‍💻 Autor
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Gean Pierre Ayala Andia
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Demo
+ 
+🎥 Video: https://youtube.com/@mtgeangg?si=SQlNRsU75oJzT4qb
+
+---
+
+## 🧠 Tecnologías usadas
+
+- React + Vite
+- React Router DOM
+- Tailwind CSS
+- Shadcn UI
+- JavaScript (ES6+)
+- Fetch API
+
+---
+
+## 📂 Estructura del proyecto
+
+src/
+├── components/
+│ └── CharacterCard.jsx
+├── pages/
+│ ├── Home.jsx
+│ └── Entities.jsx
+├── router/
+│ └── AppRouter.jsx
+├── App.jsx
+└── main.jsx
+
+
+---
+
+## 🌐 Funcionalidades
+
+## 🖼️ Capturas del proyecto
+
+### 🏠 Home
+![Home](./docs/home.png)
+
+### 📜 Entities
+![Entities](./docs/entities.png)
+
+### 🧭 Flujo de navegación
+![Router](./docs/router.png)
+
+### 🎨 UI con Shadcn
+![UI](./docs/ui.png)
+---
+
+
+## 🌐 Consumo de API
+
+La aplicación consume la API pública de Rick & Morty:
+
+https://rickandmortyapi.com/api/character
+
+Los datos se obtienen utilizando `fetch` dentro de React y se renderizan dinámicamente en pantalla.
+---
+
+## 🔗 Rutas de la aplicación
+
+- `/` → Página principal con hero y consumo de API
+- `/entities` → Lista de personajes de Rick & Morty con información detallada
+
+---
+
+## ⚙️ Instalación del proyecto
+
+```bash
+git clone https://github.com/GeanPAA/exp3react.git
+cd exp3react
+npm install
+npm run dev
